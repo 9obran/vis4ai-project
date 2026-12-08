@@ -1,0 +1,36 @@
+{
+    "team_name": "Overfitted and Proud",
+    "students": [
+        {
+            "student_id": "k11945506",
+            "first_name": "Khaled",
+            "last_name": "Awadallah",
+            "email": "khaaalid1998@gmail.com",
+            "github_user": "KhaledAwadallah"
+        },
+        
+        {
+            "student_id": "k51901369",
+            "first_name": "Omar",
+            "last_name": "Gobran",
+            "email": "omargobran@pm.me",
+            "github_user": "9obran"
+        },
+
+        {
+            "student_id": "k12247484",
+            "first_name": "Mohammad Ishtiaque",
+            "last_name": "Hossain",
+            "email": "ishtypt@gmail.com",
+            "github_user": "ishty013"
+        },
+
+        {
+            "student_id": "k1355417",
+            "first_name": "Julia Caroline",
+            "last_name": "Hammer",
+            "email": "k1355417@students.jku.at",
+            "github_user": "juliaHamm"
+        }
+    ]
+}
