@@ -53,6 +53,17 @@ To make the comparison fair:
 
 The project follows the AI4Vis setup of the lab. In each phase, one pair worked with generative AI and the other pair without it, and the roles switched after Phase I.
 
+| Phase | Pair | Setting | Folder | Code |
+|---|---|---|---|---|
+| Phase I: behavior | Pair A | AI-aided | `phase1_behavior/pair_A_ai_aided/` | `phase1_pairA.ipynb` |
+| Phase I: behavior | Pair B | Human-only | `phase1_behavior/pair_B_human_only/` | `phase1_pairB.ipynb`, `preprocessing_toxigen.ipynb` |
+| Phase II: what the model learned | Pair A | Human-only | `phase2_learn/pair_A_human_only/` | `phase2_pairB_Human.ipynb` |
+| Phase II: what the model learned | Pair B | AI-aided | `phase2_learn/pair_B_ai_aided/` | `phase2_pairB_GenAI.ipynb` |
+
+- Exported figures are stored next to the notebook that made them: `plt1.png` and `plt2.png` (Phase I, pair A), `phase2_human_visuals1.jpg` and `phase2_human_visuals2.jpg` (Phase II, pair A), and `Phase2_AI_pair_visual.jpg` (Phase II, pair B).
+- The AI-aided folders hold the AI interaction logs: `AI_interaction_log_phase1.csv` and `AI_interaction_log_phase2.csv`.
+- The root directory holds this `README.md`, the reflection report (`ReflectionReport_Phase1+Phase2.pdf`) and the final slides (`presentation_slides.pdf`).
+
 ### Phase I: behavior
 
 - **Evaluation:** accuracy, false negative rate and false positive rate per dataset and per target group.
