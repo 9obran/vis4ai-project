@@ -1,0 +1,28 @@
+{
+    "team_name": "Overfitted and Proud",
+    "students": [
+        {
+            "first_name": "Khaled",
+            "last_name": "Awadallah",
+            "workload": 0.33
+        },
+
+        {
+            "first_name": "Omar",
+            "last_name": "Gobran",
+            "workload": 0.33
+        },
+
+        {
+            "first_name": "Mohammad Ishtiaque",
+            "last_name": "Hossain",
+            "workload": 0.33
+        },
+
+        {
+            "first_name": "Julia Caroline",
+            "last_name": "Hammer",
+            "workload": 0.00
+        }
+    ]
+} 
